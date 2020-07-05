@@ -12,6 +12,7 @@ Por el lado del cliente, a través de la interfaz debe iniciar sesión con nombr
 ### Objetivos
 1. Investigar sobre el protocolo FTP para un mayor conocimiento sobre la comunicación de datos por medio de la red.
 2. Elaborar la conexión Cliente con Servidor utilizando el protocolo FTP a través de sockets en java para el envío y recepción de archivos.
+3. Aplicar métodos de encriptación y desencriptación en java, para proteger los datos enviados a través de los sockets 
 
 ### Referencias Bibliográficas
 
