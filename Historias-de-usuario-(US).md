@@ -17,3 +17,8 @@
 ## Como administrador se va a crear de manera automática el repositorio para cada uno de los usuarios registrados pueda guardar sus archivos.
 # US 9
 ## Como usuario se quiere que este pueda cerrar su sesión cuando lo desee, para proteger sus archivos.
+# US 10
+## Como desarrollador se pretende crear un método que verifique los archivos que han cambiado en las carpetas y realizar la transferencia automática al
+servidor, así brindar una mejor experiencia de usuario.
+# US 11
+## Como usuario se quiere una aplicación que permita realizar la transferencia de archivos de forma encriptada, para mayor control de seguridad. 
