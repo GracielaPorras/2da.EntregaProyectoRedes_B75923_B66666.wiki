@@ -20,3 +20,5 @@ Anónimo.(17 junio del 2017). JFileChooser Java Swing [Mensaje en un blog]. Recu
 
 Anónimo.(s.f).Pasar un fichero por socket en java [Mensaje en un blog]. Recuperado de:
 http://www.chuidiang.org/java/sockets/fichero_socket/fichero_socket.php
+
+Iba.(15 de diciembre del 2019).How to Encrypt/Decrypt files and byte arrays in Java using AES-GCM [Mensaje en un blog]. Recuperado de: https://nullbeans.com/how-to-encrypt-decrypt-files-byte-arrays-in-java-using-aes-gcm/
