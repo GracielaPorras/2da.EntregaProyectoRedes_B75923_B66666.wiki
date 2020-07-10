@@ -6,13 +6,12 @@ Graciela Porras Rojas B75923
 
 ### Descripción del Proyecto
 
-Para el segundo entregable del proyecto se va a continuar el programa de servidor y cliente FTP, que se elaboró en el primer entregable, a través del lenguaje de programación Java haciendo uso de sockets y de más elementos como threads y librerías para lograr la encriptación de la información. Para continuar con dicho proyecto se va seguir con la misma interfaz en el lado servidor, donde el usuario debe registrarse con su nombre de usuario y contraseña, al efectuar dicha acción se creará una carpeta exclusivamente para ese usuario, en esta se almacenarán archivos mandados por él mediante el cliente. Cabe recalcar que para el manejo de estos datos se va a hacer uso del gestor de bases de datos MySql. Y por el lado del cliente, a través de la interfaz debe iniciar sesión con nombre y contraseña para poder acceder y/o enviar archivos a la carpeta asociada a este, la cual fue creada anteriormente en el servidor.
-En esta segunda entrega se va encriptar la información mandada de un lado a otro, para tener un entorno más seguro en el paso de la información, otro aspecto que se va a incorporar en el programa, es que el servidor tiene que preguntar cuáles archivos hay de parte del cliente y si le falta algunos tiene que solicitarlos para guardarlos en la carpeta respectiva de cada cliente ubicada en el servidor.
+El segundo proyecto se elaboró en el lenguaje de programación Java haciendo uso de sockets y librerías para lograr la encriptación de la información. La interfaz que se realizó en la parte del servidor permite que el usuario se registre con el nombre de usuario y contraseña, así creando una carpeta exclusivamente para este. Y en la interfaz de usuario por el lado del cliente, se debe iniciar sesión con nombre y contraseña, una vez inicie sesión el servidor va a realizar una consulta para saber cuáles archivos hay de parte del cliente y si le falta algunos tiene que solicitarlos para guardarlos en la carpeta respectiva de cada cliente ubicada en el servidor. Además, se va a tomar una medida de seguridad para el envío de archivos, por lo cual, se va a implementar un mecanismo de encriptación.
 
 ### Objetivos
-1. Investigar sobre el protocolo FTP para un mayor conocimiento sobre la comunicación de datos por medio de la red.
-2. Elaborar la conexión Cliente con Servidor utilizando el protocolo FTP a través de sockets en java para el envío y recepción de archivos.
-3. Aplicar métodos de encriptación y desencriptación en java, para proteger los datos enviados a través de los sockets 
+
+1. Aplicar métodos de encriptación y desencriptación en java, para proteger los datos enviados a través de los sockets.
+2. Modificar el cliente FTP para que apunte a una carpeta fija en el equipo del usuario y verifique los archivos que han cambiado en dicha carpeta para realizar la transferencia al servidor.
 
 ### Referencias Bibliográficas
 
